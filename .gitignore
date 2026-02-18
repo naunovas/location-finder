@@ -1,0 +1,24 @@
+# Node / Next.js
+LocationsUI/node_modules
+LocationsUI/.next
+LocationsUI/.env
+LocationsUI/.env.local
+
+# Java / Spring
+LocationsFinder/target
+LocationsFinder/*.log
+
+# IntelliJ / IDE
+.idea
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Next.js build & binaries
+LocationsUI/locations-app/node_modules
+LocationsUI/locations-app/.next
+
+# Node modules
+LocationsUI/locations-app/node_modules/
